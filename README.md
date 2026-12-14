@@ -47,3 +47,4 @@ Objective: Estimate plane parameters (tilt, azimuth, height) from point clouds a
 - Perform data augmentation and standard preprocessing
 - Use CNN backbone as feature extraction from aerial images concatenated with point cloud
 - Support custom loss weights to predict plane attributes
+- Combine 2d images project on point cloud.
